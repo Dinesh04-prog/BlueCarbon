@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blue Carbon Credits Marketplace</title>
+    <meta name="description" content="Buy and sell verified blue carbon credits. Transparent projects, measurable impact." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="#">BlueCarbon</a>
+            <nav class="nav" aria-label="Primary">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav">☰</button>
+                <ul id="primary-nav" class="nav-list">
+                    <li><a href="#marketplace">Marketplace</a></li>
+                    <li><a href="#how">How it works</a></li>
+                    <li><a href="#impact">Impact</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+            <div class="header-cta">
+                <a class="btn btn-secondary" href="#">Log in</a>
+                <a class="btn btn-primary" href="#">Get started</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <h1>Invest in oceans. Accelerate climate action.</h1>
+                    <p>Discover verified blue carbon projects restoring mangroves, seagrass, and coastal ecosystems. Fund measurable impact, transparently.</p>
+                    <div class="hero-actions">
+                        <a href="#marketplace" class="btn btn-primary">Explore credits</a>
+                        <a href="#how" class="btn btn-ghost">How it works</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-value">1.2M+</div>
+                            <div class="stat-label">tCO₂e retired</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value">120+</div>
+                            <div class="stat-label">Projects listed</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-value">60+</div>
+                            <div class="stat-label">Countries</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <div class="media-card">
+                        <picture>
+                            <source srcset="assets/images/hero.jpg" type="image/jpeg">
+                            <source srcset="assets/images/hero.png" type="image/png">
+                            <img src="assets/images/hero-placeholder.svg" alt="Coastal mangrove restoration" />
+                        </picture>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-gradient" aria-hidden="true"></div>
+        </section>
+
+        <section id="marketplace" class="section section-marketplace">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Featured projects</h2>
+                    <a class="link" href="#">View all →</a>
+                </div>
+                <div class="card-grid">
+                    <article class="card">
+                        <picture>
+                            <source srcset="assets/images/card1.jpg" type="image/jpeg">
+                            <source srcset="assets/images/card1.png" type="image/png">
+                            <img class="card-media" src="assets/images/card1.svg" alt="Mangrove restoration, Indonesia" />
+                        </picture>
+                        <div class="card-body">
+                            <h3>Mangrove Restoration • Indonesia</h3>
+                            <p>Community-led restoration with MRV via satellite and in-field audits.</p>
+                            <div class="card-meta">
+                                <span class="badge">Verified</span>
+                                <span class="dot"></span>
+                                <span>VCS • 2021-2028</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="price">$8.40 / tCO₂e</span>
+                                <button class="btn btn-secondary">Buy</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <picture>
+                            <source srcset="assets/images/card2.jpg" type="image/jpeg">
+                            <source srcset="assets/images/card2.png" type="image/png">
+                            <img class="card-media" src="assets/images/card2.svg" alt="Seagrass restoration, Kenya" />
+                        </picture>
+                        <div class="card-body">
+                            <h3>Seagrass Meadows • Kenya</h3>
+                            <p>Seagrass conservation with biodiversity co-benefits and local jobs.</p>
+                            <div class="card-meta">
+                                <span class="badge">Verified</span>
+                                <span class="dot"></span>
+                                <span>Gold Standard</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="price">$10.90 / tCO₂e</span>
+                                <button class="btn btn-secondary">Buy</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <picture>
+                            <source srcset="assets/images/card3.jpg" type="image/jpeg">
+                            <source srcset="assets/images/card3.png" type="image/png">
+                            <img class="card-media" src="assets/images/card3.svg" alt="Saltmarsh restoration, UK" />
+                        </picture>
+                        <div class="card-body">
+                            <h3>Saltmarsh Recovery • UK</h3>
+                            <p>Restoration with flood protection and coastal resilience outcomes.</p>
+                            <div class="card-meta">
+                                <span class="badge">Verified</span>
+                                <span class="dot"></span>
+                                <span>VCS • 2022-2030</span>
+                            </div>
+                            <div class="card-footer">
+                                <span class="price">$7.20 / tCO₂e</span>
+                                <button class="btn btn-secondary">Buy</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="how" class="section section-steps">
+            <div class="container">
+                <div class="section-head">
+                    <h2>How it works</h2>
+                </div>
+                <ol class="steps">
+                    <li>
+                        <h3>Browse verified projects</h3>
+                        <p>Filter by methodology, vintage, location, co-benefits, and price.</p>
+                    </li>
+                    <li>
+                        <h3>Purchase credits</h3>
+                        <p>Transparent pricing with custody and retirement options at checkout.</p>
+                    </li>
+                    <li>
+                        <h3>Track your impact</h3>
+                        <p>Dashboard shows retirements, certificates, and project updates.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="impact" class="section section-impact">
+            <div class="container impact-inner">
+                <div class="impact-card">
+                    <h3>Climate impact</h3>
+                    <p>Blue carbon ecosystems can sequester up to 5x more carbon than forests.</p>
+                </div>
+                <div class="impact-card">
+                    <h3>Community</h3>
+                    <p>Revenue funds local jobs, education, and long-term stewardship.</p>
+                </div>
+                <div class="impact-card">
+                    <h3>Biodiversity</h3>
+                    <p>Habitat restoration supports fisheries and coastal species.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section section-faq">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Frequently asked questions</h2>
+                </div>
+                <div class="faq-grid">
+                    <details>
+                        <summary>What are blue carbon credits?</summary>
+                        <p>Credits from coastal and marine ecosystem projects that remove or avoid CO₂ emissions.</p>
+                    </details>
+                    <details>
+                        <summary>How are projects verified?</summary>
+                        <p>Independent standards (e.g., Verra, Gold Standard) and MRV with audits and remote sensing.</p>
+                    </details>
+                    <details>
+                        <summary>Can I retire credits on-platform?</summary>
+                        <p>Yes, you can purchase, custody, and retire credits in one flow.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a class="logo" href="#">BlueCarbon</a>
+                <p>Building a transparent and trusted blue carbon marketplace.</p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer">
+                <a href="#marketplace">Marketplace</a>
+                <a href="#how">How it works</a>
+                <a href="#impact">Impact</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <div class="footer-legal">
+                <span>© <span id="year"></span> BlueCarbon</span>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
